@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+joblib
+pydantic
+requests
+streamlit
+ruff
